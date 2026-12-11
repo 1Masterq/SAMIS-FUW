@@ -102,7 +102,8 @@ COPY --from=node-stage /app/public/build ./public/build
 # Set correct ownership and permissions
 RUN chown -R www-data:www-data /var/www/html \
     && chmod -R 755 /var/www/html \
-    && chmod -R 777 /var/www/html/storage /var/www/html/bootstrap/cache
+    && chmod -R 777 /var/www/html/storage /var/www/html/bootstrap/cache \
+    && mkdir -p /var/log/supervisor
 
 # -----------------------------------------------------------------------------
 # Configuration files
