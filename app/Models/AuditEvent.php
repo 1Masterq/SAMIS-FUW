@@ -1,0 +1,31 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\MorphTo;
+
+#[Fillable(['actor_id', 'event', 'auditable_type', 'auditable_id', 'metadata'])]
+class AuditEvent extends Model
+{
+    public const UPDATED_AT = null;
+
+    protected function casts(): array
+    {
+        return [
+            'metadata' => 'array',
+        ];
+    }
+
+    public function actor(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'actor_id');
+    }
+
+    public function auditable(): MorphTo
+    {
+        return $this->morphTo(__FUNCTION__, 'auditable_type', 'auditable_id');
+    }
+}

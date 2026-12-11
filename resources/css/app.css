@@ -1,0 +1,54 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+    --samis-navy: #18324b;
+    --samis-blue: #1f5f8b;
+    --samis-muted: #617386;
+    --samis-background: #f3f6f9;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--samis-background);
+    color: #233344;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.samis-brand {
+    color: var(--samis-navy);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.samis-topbar {
+    background: var(--samis-navy);
+}
+
+.samis-topbar .navbar-brand,
+.samis-topbar .nav-link {
+    color: #fff;
+}
+
+.samis-topbar .nav-link:hover,
+.samis-topbar .nav-link:focus {
+    color: #d7e9f7;
+}
+
+.samis-card {
+    border: 1px solid #e1e8ef;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.25rem 0.8rem rgb(24 50 75 / 5%);
+}
+
+.samis-muted {
+    color: var(--samis-muted);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+:focus-visible {
+    outline: 3px solid #78b7e5;
+    outline-offset: 2px;
+}
