@@ -74,7 +74,7 @@
         }
     },
     "config": {
-        "optimize-autoloader": false,
+        "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
         "allow-plugins": {
@@ -85,3 +85,4 @@
     "minimum-stability": "stable",
     "prefer-stable": true
 }
+

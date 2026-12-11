@@ -1,0 +1,21 @@
+# Railway deployment configuration for SAMIS
+# https://docs.railway.app/deploy/dockerfiles
+
+[build]
+builder = "DOCKERFILE"
+dockerfile = "Dockerfile"
+
+[deploy]
+# Restart policy: always restart on failure
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
+
+# Health check on the Laravel app's root path
+healthcheckPath = "/"
+healthcheckTimeout = 300
+healthcheckInterval = 10
+healthcheckTimeoutThreshold = 3
+
+# Do not run migrations automatically on deploy.
+# Migrations must be run manually via Railway CLI or Console.
+nixpacks = false

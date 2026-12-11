@@ -1,0 +1,53 @@
+﻿# Git
+.git/
+.gitignore
+
+# Environment and secrets (must be set via Railway variables, never in image)
+.env
+.env.local
+.env.production
+.env.backup
+
+# PHP
+vendor/
+vendor.php
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Build outputs
+public/build/
+public/hot
+public/storage
+public/fonts-manifest.dev.json
+
+# Storage and cache
+storage/*.key
+storage/pail
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*.php
+bootstrap/cache/*.json
+bootstrap/cache/*.php
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+storage/logs/*.log
+
+# Testing
+.phpunit.result.cache
+.phpunit.cache
+tests/bootstrap.php
+
+# Misc
+README.md
